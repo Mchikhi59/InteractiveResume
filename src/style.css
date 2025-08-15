@@ -1,0 +1,44 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FDFBF8;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -21px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background-color: #D1D5DB;
+}
+.timeline-dot {
+    position: absolute;
+    left: -29px;
+    top: 4px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #A58A73;
+    border: 3px solid #FDFBF8;
+}
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 400px;
+    max-height: 50vh;
+}
+@media (max-width: 640px) {
+    .timeline-item::before { left: 10px; }
+    .timeline-dot { left: 2px; }
+}
+body.dark {
+    background-color: #1F2937;
+    color: #FDFBF8;
+}
+body.dark .timeline-dot { border-color: #1F2937; }
+body.dark .timeline-item::before { background-color: #374151; }
